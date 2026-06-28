@@ -1,0 +1,579 @@
+{
+  "asOfDate": "2026-06-28",
+  "source": "official-kbo",
+  "teams": [
+    {
+      "team": "LG",
+      "rank": 1,
+      "games": 76,
+      "wins": 48,
+      "losses": 28,
+      "draws": 0,
+      "winRate": 0.632,
+      "gamesBehind": 0
+    },
+    {
+      "team": "SAMSUNG",
+      "rank": 2,
+      "games": 75,
+      "wins": 43,
+      "losses": 30,
+      "draws": 2,
+      "winRate": 0.589,
+      "gamesBehind": 3.5
+    },
+    {
+      "team": "KT",
+      "rank": 3,
+      "games": 75,
+      "wins": 43,
+      "losses": 31,
+      "draws": 1,
+      "winRate": 0.581,
+      "gamesBehind": 4
+    },
+    {
+      "team": "KIA",
+      "rank": 4,
+      "games": 77,
+      "wins": 41,
+      "losses": 35,
+      "draws": 1,
+      "winRate": 0.539,
+      "gamesBehind": 7
+    },
+    {
+      "team": "DOOSAN",
+      "rank": 5,
+      "games": 77,
+      "wins": 38,
+      "losses": 37,
+      "draws": 2,
+      "winRate": 0.507,
+      "gamesBehind": 9.5
+    },
+    {
+      "team": "HANWHA",
+      "rank": 6,
+      "games": 75,
+      "wins": 36,
+      "losses": 37,
+      "draws": 2,
+      "winRate": 0.493,
+      "gamesBehind": 10.5
+    },
+    {
+      "team": "NC",
+      "rank": 7,
+      "games": 74,
+      "wins": 34,
+      "losses": 39,
+      "draws": 1,
+      "winRate": 0.466,
+      "gamesBehind": 12.5
+    },
+    {
+      "team": "LOTTE",
+      "rank": 8,
+      "games": 75,
+      "wins": 32,
+      "losses": 41,
+      "draws": 2,
+      "winRate": 0.438,
+      "gamesBehind": 14.5
+    },
+    {
+      "team": "SSG",
+      "rank": 9,
+      "games": 76,
+      "wins": 30,
+      "losses": 44,
+      "draws": 2,
+      "winRate": 0.405,
+      "gamesBehind": 17
+    },
+    {
+      "team": "KIWOOM",
+      "rank": 10,
+      "games": 78,
+      "wins": 27,
+      "losses": 50,
+      "draws": 1,
+      "winRate": 0.351,
+      "gamesBehind": 21.5
+    }
+  ],
+  "headToHead": {
+    "LG": {
+      "SAMSUNG": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 3,
+        "losses": 5,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 7,
+        "losses": 4,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 7,
+        "losses": 2,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 3,
+        "losses": 3,
+        "draws": 0
+      },
+      "NC": {
+        "wins": 5,
+        "losses": 3,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 7,
+        "losses": 4,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 8,
+        "losses": 1,
+        "draws": 0
+      },
+      "KIWOOM": {
+        "wins": 4,
+        "losses": 2,
+        "draws": 0
+      }
+    },
+    "SAMSUNG": {
+      "LG": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 7,
+        "losses": 3,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 3,
+        "losses": 5,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 1
+      },
+      "HANWHA": {
+        "wins": 6,
+        "losses": 2,
+        "draws": 1
+      },
+      "NC": {
+        "wins": 7,
+        "losses": 2,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 2,
+        "losses": 3,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 0
+      },
+      "KIWOOM": {
+        "wins": 6,
+        "losses": 3,
+        "draws": 0
+      }
+    },
+    "KT": {
+      "LG": {
+        "wins": 5,
+        "losses": 3,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 3,
+        "losses": 7,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 6,
+        "losses": 3,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 6,
+        "losses": 3,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 4,
+        "losses": 2,
+        "draws": 0
+      },
+      "NC": {
+        "wins": 6,
+        "losses": 2,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 2,
+        "losses": 2,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 5,
+        "losses": 7,
+        "draws": 0
+      },
+      "KIWOOM": {
+        "wins": 6,
+        "losses": 2,
+        "draws": 1
+      }
+    },
+    "KIA": {
+      "LG": {
+        "wins": 4,
+        "losses": 7,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 5,
+        "losses": 3,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 3,
+        "losses": 6,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 4,
+        "losses": 7,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 5,
+        "losses": 4,
+        "draws": 0
+      },
+      "NC": {
+        "wins": 2,
+        "losses": 4,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 6,
+        "losses": 2,
+        "draws": 1
+      },
+      "SSG": {
+        "wins": 3,
+        "losses": 2,
+        "draws": 0
+      },
+      "KIWOOM": {
+        "wins": 9,
+        "losses": 0,
+        "draws": 0
+      }
+    },
+    "DOOSAN": {
+      "LG": {
+        "wins": 2,
+        "losses": 7,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 1
+      },
+      "KT": {
+        "wins": 3,
+        "losses": 6,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 7,
+        "losses": 4,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 5,
+        "losses": 6,
+        "draws": 1
+      },
+      "NC": {
+        "wins": 3,
+        "losses": 1,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 6,
+        "losses": 3,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 3,
+        "losses": 3,
+        "draws": 0
+      },
+      "KIWOOM": {
+        "wins": 5,
+        "losses": 3,
+        "draws": 0
+      }
+    },
+    "HANWHA": {
+      "LG": {
+        "wins": 3,
+        "losses": 3,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 2,
+        "losses": 6,
+        "draws": 1
+      },
+      "KT": {
+        "wins": 2,
+        "losses": 4,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 4,
+        "losses": 5,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 6,
+        "losses": 5,
+        "draws": 1
+      },
+      "NC": {
+        "wins": 2,
+        "losses": 6,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 5,
+        "losses": 2,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 8,
+        "losses": 2,
+        "draws": 0
+      },
+      "KIWOOM": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 0
+      }
+    },
+    "NC": {
+      "LG": {
+        "wins": 3,
+        "losses": 5,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 2,
+        "losses": 7,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 2,
+        "losses": 6,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 4,
+        "losses": 2,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 1,
+        "losses": 3,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 6,
+        "losses": 2,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 8,
+        "losses": 4,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 3,
+        "losses": 4,
+        "draws": 1
+      },
+      "KIWOOM": {
+        "wins": 5,
+        "losses": 6,
+        "draws": 0
+      }
+    },
+    "LOTTE": {
+      "LG": {
+        "wins": 4,
+        "losses": 7,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 3,
+        "losses": 2,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 2,
+        "losses": 2,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 2,
+        "losses": 6,
+        "draws": 1
+      },
+      "DOOSAN": {
+        "wins": 3,
+        "losses": 6,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 2,
+        "losses": 5,
+        "draws": 0
+      },
+      "NC": {
+        "wins": 4,
+        "losses": 8,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 5,
+        "losses": 3,
+        "draws": 1
+      },
+      "KIWOOM": {
+        "wins": 7,
+        "losses": 2,
+        "draws": 0
+      }
+    },
+    "SSG": {
+      "LG": {
+        "wins": 1,
+        "losses": 8,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 7,
+        "losses": 5,
+        "draws": 0
+      },
+      "KIA": {
+        "wins": 2,
+        "losses": 3,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 3,
+        "losses": 3,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 2,
+        "losses": 8,
+        "draws": 0
+      },
+      "NC": {
+        "wins": 4,
+        "losses": 3,
+        "draws": 1
+      },
+      "LOTTE": {
+        "wins": 3,
+        "losses": 5,
+        "draws": 1
+      },
+      "KIWOOM": {
+        "wins": 4,
+        "losses": 5,
+        "draws": 0
+      }
+    },
+    "KIWOOM": {
+      "LG": {
+        "wins": 2,
+        "losses": 4,
+        "draws": 0
+      },
+      "SAMSUNG": {
+        "wins": 3,
+        "losses": 6,
+        "draws": 0
+      },
+      "KT": {
+        "wins": 2,
+        "losses": 6,
+        "draws": 1
+      },
+      "KIA": {
+        "wins": 0,
+        "losses": 9,
+        "draws": 0
+      },
+      "DOOSAN": {
+        "wins": 3,
+        "losses": 5,
+        "draws": 0
+      },
+      "HANWHA": {
+        "wins": 4,
+        "losses": 4,
+        "draws": 0
+      },
+      "NC": {
+        "wins": 6,
+        "losses": 5,
+        "draws": 0
+      },
+      "LOTTE": {
+        "wins": 2,
+        "losses": 7,
+        "draws": 0
+      },
+      "SSG": {
+        "wins": 5,
+        "losses": 4,
+        "draws": 0
+      }
+    }
+  },
+  "lastUpdated": "2026-06-28T01:39:37.324Z"
+}
